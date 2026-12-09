@@ -44,7 +44,7 @@ jobs:
       - uses: actions/checkout@v6
         with:
           persist-credentials: false
-      - uses: raven-actions/actionlint@v2.2.0
+      - uses: raven-actions/actionlint@v2.3.0
 
   app-checks:
     name: macOS app checks
